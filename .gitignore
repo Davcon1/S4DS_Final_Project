@@ -8,16 +8,6 @@ results/secondary_cache/
 results/*_dev.*
 results/*_quick.*
 
-# LaTeX build files
-paper/*.aux
-paper/*.bbl
-paper/*.blg
-paper/*.out
-paper/*.fls
-paper/*.fdb_latexmk
-paper/*.synctex.gz
-paper/S4DS_Final_Project.log
-
 # OS
 .DS_Store
 Thumbs.db

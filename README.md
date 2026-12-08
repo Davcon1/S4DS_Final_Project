@@ -30,9 +30,6 @@ data/
   Readme.txt        the dataset's own readme, with its licence and citation
 results/            every output of run_all.py: JSON results, prediction CSVs, figures
   logs/             the printed output of each step
-paper/              LaTeX source, NeurIPS 2026 style file, and the two figures it uses
-slides/             slides for the 5-minute video
-docs/               proposal, July checkpoint, first draft, and the no-weather run notes
 ```
 
 ## Reproduce
@@ -43,8 +40,7 @@ python run_all.py
 ```
 
 `run_all.py` copies `data/hour.csv` into `results/`, runs each step there, saves each step's
-printed output in `results/logs/`, removes the copy, and copies `david.png` and `arush.png`
-into `paper/`. The whole run takes about 17 minutes on 2 CPU cores. To run only some steps:
+printed output in `results/logs/`, and removes the copy. The whole run takes about 17 minutes on 2 CPU cores. To run only some steps:
 `python run_all.py bianca secondary` (steps: `david`, `arush`, `arush2`, `bianca`,
 `secondary`, and `checkpoint`, which is not run by default).
 

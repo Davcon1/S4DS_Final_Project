@@ -2,8 +2,8 @@
 
 The analysis scripts in src/ read hour.csv from, and write their outputs to, the folder
 they are run from. This runner copies data/hour.csv into results/, runs each step there
-in order, saves each step's printed output in results/logs/, removes the copy of hour.csv,
-and copies the two figures the paper uses into paper/.
+in order, saves each step's printed output in results/logs/, and removes the copy of
+hour.csv.
 
   step       command (run in results/)                    makes
   david      python ../src/david.py                       Table 1, appendix tuning/MAE table, Figure 1
@@ -30,7 +30,7 @@ import sys
 import time
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
-SRC, DATA, RESULTS, PAPER = (os.path.join(ROOT, d) for d in ("src", "data", "results", "paper"))
+SRC, DATA, RESULTS = (os.path.join(ROOT, d) for d in ("src", "data", "results"))
 
 STEPS = [
     ("david", ["david.py"]),
@@ -41,7 +41,6 @@ STEPS = [
     ("checkpoint", ["baseline.py"]),
 ]
 DEFAULT = [name for name, _ in STEPS if name != "checkpoint"]
-PAPER_FIGURES = ["david.png", "arush.png"]
 
 
 def run(name, args, env):
@@ -79,11 +78,7 @@ def main(requested):
     finally:
         os.remove(data_copy)
 
-    for fig in PAPER_FIGURES:
-        if os.path.exists(os.path.join(RESULTS, fig)):
-            shutil.copyfile(os.path.join(RESULTS, fig), os.path.join(PAPER, fig))
-    print("\nAll done. Outputs are in results/, logs in results/logs/, and %s were copied to paper/."
-          % " and ".join(PAPER_FIGURES))
+    print("\nAll done. Outputs are in results/ and logs in results/logs/.")
 
 
 if __name__ == "__main__":
