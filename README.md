@@ -102,4 +102,4 @@ https://archive.ics.uci.edu/dataset/275/bike+sharing+dataset, licensed CC BY 4.0
 - **Bianca:** no-weather sensitivity analysis (`bianca.py`), a re-run of Table 1 with matched
   package versions, writing.
 
-AI assistance (Claude) was used to draft code and text; see the acknowledgements in the paper.
+AI assistance (Claude) was used to draft code and check text; see the acknowledgements in the paper.
