@@ -1,0 +1,79 @@
+rows loaded: 17379
+hours in 2011-2012: 17544  missing: 165
+dropped (first week): 161
+dropped (lag on a missing hour): 387
+rows used: 16831
+
+No-weather specification (51 columns)
+
+2012-07: train 12550 rows, test 744 rows
+  ridge: chose alpha = 31.6 (CV RMSE 81.3)
+  xgboost: chose trial 11 (CV RMSE 87.2)  {"n_estimators": 335, "learning_rate": 0.08797716647116602, "max_depth": 3, "min_child_weight": 16.128064429469536, "subsample": 0.9854683491379883, "colsample_bytree": 0.660209932168471, "reg_lambda": 2.7966438609763538}
+  naive   RMSE  101.9 [  79.5,  124.0]   MAE  64.2 [ 52.1,  78.8]   mean error  +4.1
+  ridge   RMSE   94.2 [  80.7,  106.6]   MAE  60.6 [ 51.0,  70.4]   mean error +42.9
+  xgboost RMSE   91.1 [  78.5,  102.6]   MAE  58.9 [ 49.8,  68.3]   mean error +35.7
+  xgboost - ridge RMSE   -3.1 [  -5.9,   -0.2]  -> xgboost better
+  ridge   - naive RMSE   -7.7 [ -25.0,   +9.8]  -> tie
+  xgboost - naive RMSE  -10.8 [ -26.7,   +5.3]  -> tie
+
+2012-08: train 13294 rows, test 744 rows
+  ridge: chose alpha = 31.6 (CV RMSE 82.0)
+  xgboost: chose trial 29 (CV RMSE 84.0)  {"n_estimators": 272, "learning_rate": 0.05548531371955877, "max_depth": 4, "min_child_weight": 1.0594591898942671, "subsample": 0.7974286239773585, "colsample_bytree": 0.9886393653787552, "reg_lambda": 0.7184485727446682}
+  naive   RMSE   77.2 [  62.4,   91.2]   MAE  42.2 [ 34.9,  50.6]   mean error  -2.0
+  ridge   RMSE   87.4 [  76.2,   98.2]   MAE  56.8 [ 51.1,  62.7]   mean error +37.3
+  xgboost RMSE   81.6 [  71.4,   91.3]   MAE  52.5 [ 47.2,  58.2]   mean error +30.0
+  xgboost - ridge RMSE   -5.9 [  -9.4,   -2.5]  -> xgboost better
+  ridge   - naive RMSE  +10.2 [  -2.1,  +22.4]  -> tie
+  xgboost - naive RMSE   +4.4 [  -7.8,  +16.1]  -> tie
+
+2012-09: train 14038 rows, test 720 rows
+  ridge: chose alpha = 31.6 (CV RMSE 81.7)
+  xgboost: chose trial 1 (CV RMSE 83.8)  {"n_estimators": 236, "learning_rate": 0.04021950689965888, "max_depth": 7, "min_child_weight": 6.674066528967585, "subsample": 0.6110236452972273, "colsample_bytree": 0.9014052434699227, "reg_lambda": 4.115569496215322}
+  naive   RMSE  111.8 [  81.4,  138.0]   MAE  61.8 [ 46.4,  79.6]   mean error  +6.9
+  ridge   RMSE  108.8 [  90.6,  127.1]   MAE  69.3 [ 58.8,  81.2]   mean error +47.6
+  xgboost RMSE  101.9 [  85.7,  117.6]   MAE  64.6 [ 55.5,  74.7]   mean error +39.9
+  xgboost - ridge RMSE   -6.9 [ -11.6,   -2.0]  -> xgboost better
+  ridge   - naive RMSE   -3.0 [ -20.4,  +15.0]  -> tie
+  xgboost - naive RMSE   -9.9 [ -27.2,   +8.6]  -> tie
+
+2012-10: train 14758 rows, test 673 rows
+  ridge: chose alpha = 31.6 (CV RMSE 83.2)
+  xgboost: chose trial 18 (CV RMSE 84.8)  {"n_estimators": 479, "learning_rate": 0.022869608591024486, "max_depth": 8, "min_child_weight": 2.428293631353329, "subsample": 0.6292760289563863, "colsample_bytree": 0.7031212475986947, "reg_lambda": 19.470880781292344}
+  naive   RMSE  105.8 [  84.5,  125.5]   MAE  62.0 [ 50.1,  74.8]   mean error  -5.4
+  ridge   RMSE  103.0 [  89.1,  115.5]   MAE  67.5 [ 59.2,  76.0]   mean error +32.5
+  xgboost RMSE   93.8 [  78.9,  107.5]   MAE  60.7 [ 52.7,  69.5]   mean error +24.0
+  xgboost - ridge RMSE   -9.2 [ -13.7,   -5.2]  -> xgboost better
+  ridge   - naive RMSE   -2.8 [ -14.9,  +11.5]  -> tie
+  xgboost - naive RMSE  -12.0 [ -23.8,   +1.1]  -> tie
+
+2012-11: train 15431 rows, test 665 rows
+  ridge: chose alpha = 31.6 (CV RMSE 84.8)
+  xgboost: chose trial 1 (CV RMSE 85.3)  {"n_estimators": 236, "learning_rate": 0.04021950689965888, "max_depth": 7, "min_child_weight": 6.674066528967585, "subsample": 0.6110236452972273, "colsample_bytree": 0.9014052434699227, "reg_lambda": 4.115569496215322}
+  naive   RMSE  126.5 [ 105.8,  146.1]   MAE  81.0 [ 67.1,  95.3]   mean error -16.3
+  ridge   RMSE   91.5 [  78.0,  103.6]   MAE  58.1 [ 49.0,  67.5]   mean error +11.4
+  xgboost RMSE   86.6 [  74.7,   99.2]   MAE  55.4 [ 47.7,  63.5]   mean error  +3.6
+  xgboost - ridge RMSE   -5.0 [ -15.2,   +4.1]  -> tie
+  ridge   - naive RMSE  -35.0 [ -48.4,  -20.9]  -> ridge better
+  xgboost - naive RMSE  -40.0 [ -55.9,  -24.4]  -> xgboost better
+
+2012-12: train 16096 rows, test 735 rows
+  ridge: chose alpha = 31.6 (CV RMSE 85.0)
+  xgboost: chose trial 18 (CV RMSE 83.8)  {"n_estimators": 479, "learning_rate": 0.022869608591024486, "max_depth": 8, "min_child_weight": 2.428293631353329, "subsample": 0.6292760289563863, "colsample_bytree": 0.7031212475986947, "reg_lambda": 19.470880781292344}
+  naive   RMSE  112.0 [  82.4,  140.9]   MAE  65.9 [ 48.2,  86.0]   mean error -23.7
+  ridge   RMSE   76.2 [  63.9,   87.3]   MAE  48.7 [ 39.7,  58.0]   mean error  -2.4
+  xgboost RMSE   72.0 [  59.5,   84.2]   MAE  45.4 [ 36.9,  55.0]   mean error  -6.6
+  xgboost - ridge RMSE   -4.3 [  -9.0,   +0.3]  -> tie
+  ridge   - naive RMSE  -35.8 [ -59.5,  -12.4]  -> ridge better
+  xgboost - naive RMSE  -40.0 [ -60.9,  -19.5]  -> xgboost better
+
+all 6 test months pooled (4281 hours)
+  naive   RMSE  106.5 [  96.1,  115.8]   MAE  62.5 [ 56.6,  68.6]   mean error  -5.9
+  ridge   RMSE   94.0 [  88.0,   99.3]   MAE  60.0 [ 56.1,  63.6]   mean error +28.4
+  xgboost RMSE   88.2 [  82.5,   93.4]   MAE  56.2 [ 52.5,  59.6]   mean error +21.3
+  xgboost - ridge RMSE   -5.8 [  -8.1,   -3.6]  -> xgboost better
+  ridge   - naive RMSE  -12.5 [ -19.9,   -5.2]  -> ridge better
+  xgboost - naive RMSE  -18.3 [ -25.1,  -11.3]  -> xgboost better
+
+total run time: 234 s
+  ridge: no weather - full RMSE +4.2 [-0.7, +8.8]
+  xgboost: no weather - full RMSE +14.6 [+10.5, +18.5]

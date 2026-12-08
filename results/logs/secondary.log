@@ -1,0 +1,48 @@
+rows loaded: 17379
+hours in 2011-2012: 17544  missing: 165
+dropped (first week): 161
+dropped (lag on a missing hour): 387
+rows used: 16831
+2012-07  out-of-fold smearing factor: ridge 1.086  xgboost 1.173
+2012-08  out-of-fold smearing factor: ridge 1.204  xgboost 1.151
+2012-09  out-of-fold smearing factor: ridge 1.060  xgboost 1.123
+2012-10  out-of-fold smearing factor: ridge 1.059  xgboost 1.130
+2012-11  out-of-fold smearing factor: ridge 1.063  xgboost 1.117
+2012-12  out-of-fold smearing factor: ridge 1.072  xgboost 1.120
+max |ridge - david_predictions.csv| = 0.0005
+max |xgboost - david_predictions.csv| = 0.0005
+xgboost_int_hour done in 196 s; trials chosen [20, 22, 22, 1, 20, 20]
+
+pooled over 4281 test hours (95% day-block intervals, same resamples as Table 1)
+  ridge                  RMSE   89.8 [  83.1,   96.1]  mean error +21.2
+  xgboost                RMSE   73.6 [  68.9,   77.8]  mean error +25.5
+  ridge_smear_oof        RMSE   90.0 [  83.7,   96.0]  mean error  -1.1
+  xgboost_smear_oof      RMSE   69.1 [  64.2,   73.9]  mean error  -6.3
+  xgboost_seed1          RMSE   75.0 [  70.3,   79.4]  mean error +26.3
+  xgboost_seed2          RMSE   74.6 [  70.0,   78.9]  mean error +25.9
+  xgboost_seed3          RMSE   75.1 [  70.5,   79.4]  mean error +26.7
+  xgboost_seed4          RMSE   74.6 [  70.0,   79.0]  mean error +26.6
+  ridge_no_weather       RMSE   94.0 [  88.0,   99.3]  mean error +28.4
+  xgboost_no_weather     RMSE   88.2 [  82.5,   93.4]  mean error +21.3
+  xgboost_int_hour       RMSE   75.3 [  70.3,   80.1]  mean error +26.1
+
+  comparison (a minus b)                         pooled RMSE difference   a better / tie / worse
+  xgboost - ridge                                 -16.2 [ -21.1,  -11.6]   5 / 1 / 0
+  ridge_smear_oof - ridge                          +0.2 [  -2.4,   +2.7]   2 / 3 / 1
+  xgboost_smear_oof - xgboost                      -4.5 [  -7.2,   -1.7]   1 / 5 / 0
+  xgboost_smear_oof - ridge_smear_oof             -20.9 [ -26.2,  -15.6]   5 / 1 / 0
+  ridge_no_weather - ridge                         +4.2 [  -0.7,   +8.8]   0 / 5 / 1
+  xgboost_no_weather - xgboost                    +14.6 [ +10.5,  +18.5]   0 / 1 / 5
+  xgboost_no_weather - ridge_no_weather            -5.8 [  -8.1,   -3.6]   4 / 2 / 0
+  xgboost_int_hour - xgboost                       +1.7 [  -0.2,   +3.7]   0 / 6 / 0
+  xgboost_int_hour - ridge                        -14.5 [ -19.2,   -9.9]   5 / 1 / 0
+  xgboost_seed1 - xgboost                          +1.4 [  +0.5,   +2.5]   0 / 4 / 2
+  xgboost_seed1 - ridge                           -14.8 [ -19.4,  -10.5]   5 / 1 / 0
+  xgboost_seed2 - xgboost                          +1.0 [  -0.1,   +2.3]   0 / 6 / 0
+  xgboost_seed2 - ridge                           -15.2 [ -19.6,  -10.6]   5 / 1 / 0
+  xgboost_seed3 - xgboost                          +1.5 [  +0.4,   +2.6]   0 / 4 / 2
+  xgboost_seed3 - ridge                           -14.7 [ -19.5,  -10.3]   5 / 1 / 0
+  xgboost_seed4 - xgboost                          +1.0 [  -0.1,   +2.1]   0 / 5 / 1
+  xgboost_seed4 - ridge                           -15.2 [ -20.0,  -10.4]   5 / 1 / 0
+
+total run time: 223 s

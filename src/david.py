@@ -1,13 +1,10 @@
 """XGBoost in the same rolling-origin loop as the baseline (David).
 
-Compares seasonal naive, tuned ridge and tuned XGBoost for 24-hour-ahead hourly
-bike-share demand. Everything that is not XGBoost-specific is imported from
-baseline.py, so the three models share rows, features, folds and metrics.
-
 Run:  python david.py            all six test months (Jul-Dec 2012)
       python david.py 1          first test month only (development check)
-Needs hour.csv and baseline.py in the same folder.
-Out:  a printed summary, david_results.json, david_predictions.csv, david.png
+Needs baseline.py beside this script and hour.csv in the working folder
+Out:  a printed summary, david_results.json, david_predictions.csv, david.png,
+written to the working folder
 """
 
 import csv

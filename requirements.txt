@@ -1,0 +1,5 @@
+# Versions behind every number in the paper (Python 3.13, Linux x86_64, 2 CPU threads).
+# NumPy and XGBoost must match exactly for the results to reproduce; Matplotlib only draws the figures.
+numpy==2.5.3
+xgboost==3.4.1
+matplotlib>=3.10
