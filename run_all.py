@@ -19,8 +19,7 @@ hour.csv.
 Usage:  python run_all.py                 every step except checkpoint, in the order above
         python run_all.py bianca secondary   only the steps named (they still run in order)
 
-About 17 minutes on 2 CPU cores. The numbers reproduce exactly only on Linux with the
-package versions in requirements.txt (see README.md).
+About 17 minutes on 2 CPU cores.
 """
 
 import os
