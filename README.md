@@ -13,7 +13,7 @@ python -m pip install -r requirements.txt
 python run_all.py
 ```
 
-This takes about 17 minutes on 2 CPU cores and writes everything to `results/`. Exact numbers require Linux (Python 3.13, NumPy 2.5.3, XGBoost 3.4.1): XGBoost's subsampling differs on Windows.
+This takes about 17 minutes on 2 CPU cores and writes everything to `results/`.
 
 ## Files
 
