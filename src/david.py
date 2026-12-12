@@ -258,7 +258,7 @@ def figure(results, pooled, path):
         for side in ("top", "right"):
             ax.spines[side].set_visible(False)
     fig.text(0.5, 0.005, "Bars: 95% day-block bootstrap intervals (1,000 resamples). Hollow marker: interval "
-             "contains zero (tie).\nData: UCI Bike Sharing Dataset (Fanaee-T & Gama, 2013), CC BY 4.0.",
+             "contains zero (inconclusive).\nData: UCI Bike Sharing Dataset (Fanaee-T & Gama, 2013), CC BY 4.0.",
              ha="center", fontsize=7)
     fig.tight_layout(rect=(0, 0.05, 1, 1))
     fig.savefig(path, dpi=200)
